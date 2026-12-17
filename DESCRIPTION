@@ -1,6 +1,6 @@
 Package: lmhelprs
 Title: Helper Functions for Linear Model Analysis
-Version: 0.4.5
+Version: 0.4.6
 Authors@R: 
     c(person(given = "Shu Fai",
              family = "Cheung",
@@ -23,14 +23,14 @@ License: GPL (>= 3)
 Encoding: UTF-8
 Suggests: knitr, rmarkdown, tinytest, semPlot
 VignetteBuilder: knitr
-Depends: R (>= 2.10)
+Depends: R (>= 4.1.0)
 LazyData: true
 Imports: stats
-Config/roxygen2/version: 8.0.0
+Config/roxygen2/version: 8.1.2
 NeedsCompilation: no
-Packaged: 2026-06-29 14:33:13 UTC; shufa
+Packaged: 2026-12-17 12:08:08 UTC; shufa
 Author: Shu Fai Cheung [aut, cre] (ORCID:
     <https://orcid.org/0000-0002-9871-9448>)
 Maintainer: Shu Fai Cheung <shufai.cheung@gmail.com>
 Repository: CRAN
-Date/Publication: 2026-06-30 11:00:02 UTC
+Date/Publication: 2026-12-17 13:20:02 UTC

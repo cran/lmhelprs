@@ -1,3 +1,23 @@
+# lmhelprs 0.4.6
+
+## New Features
+
+- Added these methods for the output
+  of `many_lm()`: `update()`, `coef()`,
+  `vcov()`, `confint()`, `nobs()`,
+  `model.frame()`, `variable.names()`,
+  and
+  `getCall()`.
+
+## Miscellaneous
+
+- In `print.summary_lm_list_lmhelprs()`,
+  if the model summary is not generated
+  by `summary.glm()` or `summary.lm()`,
+  the default print method will be used
+  to print the summary.
+  (0.4.5.10)
+
 # lmhelprs 0.4.5
 
 ## Miscellaneous
@@ -6,7 +26,6 @@
   regression models with exactly the
   same predictors.
   (0.4.4.1)
-
 
 # lmhelprs 0.4.4
 
